@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "cursedspaces",
+	"version": "${version}",
+	"name": "CursedSpaces",
+	"description": "Explore the places where sanity ends.",
+	"authors": [
+		"Rin Shar"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/cursedspaces/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.rinshar.cursedspaces.CursedSpaces"
+		],
+      "client": [
+        "net.rinshar.cursedspaces.CursedSpacesClient"
+      ],
+		"fabric-datagen": [
+			"net.rinshar.cursedspaces.CursedSpacesDataGenerator"
+		]
+	},
+	"mixins": [
+		"cursedspaces.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
